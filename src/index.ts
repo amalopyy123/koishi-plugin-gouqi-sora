@@ -283,7 +283,7 @@ export function apply(ctx: Context, config: Config) {
 
           // 5. --- 发送结果 ---
           if (config.sendAsLink) {
-            return `${successMessage}\n🎬 视频链接：${videoUrl}`;
+            await session.send(`${successMessage}\n🎬 视频链接：${videoUrl}`);
           }
           try {
             await session.send(h.video(videoUrl));

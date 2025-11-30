@@ -1,7 +1,7 @@
 {
   "name": "koishi-plugin-gouqi-sora",
   "description": "用于对接sora生成视频",
-  "version": "0.0.1",
+  "version": "0.0.4",
   "main": "lib/index.js",
   "typings": "lib/index.d.ts",
   "files": [
